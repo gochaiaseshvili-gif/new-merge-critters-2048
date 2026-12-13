@@ -1,0 +1,20 @@
+{
+  "name": "new-merge-critters-2048",
+  "version": "1.0.0",
+  "description": "Casual 2D number merge puzzle game with cute critters, ready for Capacitor Android.",
+  "main": "index.html",
+  "scripts": {
+    "build:www": "node -e \"const fs=require('fs'),path=require('path');fs.mkdirSync('www/js',{recursive:true});['index.html','style.css'].forEach(f=>fs.copyFileSync(f,path.join('www',f)));fs.readdirSync('js').forEach(f=>fs.copyFileSync(path.join('js',f),path.join('www','js',f)));console.log('Synced www/');\"",
+    "cap:sync": "npm run build:www && npx cap sync android",
+    "cap:open": "npx cap open android"
+  },
+  "author": "Iaseg Studio <gocha.iaseshvili@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0"
+  }
+}

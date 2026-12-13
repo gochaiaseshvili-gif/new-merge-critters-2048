@@ -1,4 +1,4 @@
 node_modules/
-android/
 HANDOFF.md
-
+.DS_Store
+Thumbs.db

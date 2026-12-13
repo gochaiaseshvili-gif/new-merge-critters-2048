@@ -1,0 +1,14 @@
+{
+  "appId": "com.iasegstudio.mergecritters2048",
+  "appName": "New Merge Critters 2048",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#14112b",
+    "allowMixedContent": false,
+    "captureInput": true
+  }
+}
